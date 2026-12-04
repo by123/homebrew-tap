@@ -1,6 +1,6 @@
 cask "byline" do
-  version "0.18.9"
-  sha256 "0da958e4c3d64a169bcd648e769df816f68c4ae21c96cc00b3645b5bd942be2e"
+  version "0.18.10"
+  sha256 "23576f69d4ab80e4ef4d5e31e139a2dfbf7b1435a3d64b87d48b7e466a219e3e"
 
   url "https://github.com/by123/byline-releases/releases/download/v#{version}/Byline-#{version}-universal.dmg"
   name "Byline"
